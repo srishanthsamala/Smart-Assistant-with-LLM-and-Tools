@@ -1,0 +1,84 @@
+[
+  {
+    "timestamp": "2025-08-26T16:29:02.542997Z",
+    "query": "Translate 'Good Morning' into German and then multiply 5 and 6.",
+    "plan": [
+      {
+        "type": "translate",
+        "text": "Good Morning"
+      },
+      {
+        "type": "math",
+        "text": "multiply 5 and 6."
+      }
+    ],
+    "results": [
+      {
+        "step": 1,
+        "type": "translate",
+        "input": "Good Morning",
+        "output": "Guten Morgen"
+      },
+      {
+        "step": 2,
+        "type": "math",
+        "input": "multiply 5 and 6.",
+        "output": "30"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-08-26T16:29:17.317086Z",
+    "query": "Translate 'Sunshine' into German.",
+    "plan": [
+      {
+        "type": "translate",
+        "text": "Sunshine"
+      }
+    ],
+    "results": [
+      {
+        "step": 1,
+        "type": "translate",
+        "input": "Sunshine",
+        "output": "Sonnenschein"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-08-26T16:29:42.361609Z",
+    "query": "What is the distance between Earth and Mars?",
+    "plan": [
+      {
+        "type": "llm",
+        "text": "What is the distance between Earth and Mars?"
+      }
+    ],
+    "results": [
+      {
+        "step": 1,
+        "type": "llm",
+        "input": "What is the distance between Earth and Mars?",
+        "output": "\u274c LLM error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-08-26T16:29:49.721902Z",
+    "query": "What is the distance between Earth and Mars?",
+    "plan": [
+      {
+        "type": "llm",
+        "text": "What is the distance between Earth and Mars?"
+      }
+    ],
+    "results": [
+      {
+        "step": 1,
+        "type": "llm",
+        "input": "What is the distance between Earth and Mars?",
+        "output": "\u274c LLM error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}"
+      }
+    ]
+  }
+]

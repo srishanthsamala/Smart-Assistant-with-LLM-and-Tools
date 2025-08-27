@@ -1,0 +1,2 @@
+User: Multiply 9 and 8, and also tell me the capital of Japan.
+Bot: Sorry, I cannot handle multi-step mixed queries yet.

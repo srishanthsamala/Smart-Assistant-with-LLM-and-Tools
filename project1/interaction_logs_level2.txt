@@ -1,0 +1,2 @@
+User: What is 12 times 7?
+Bot: Calculator result: 84
